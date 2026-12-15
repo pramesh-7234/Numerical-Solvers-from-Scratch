@@ -1,0 +1,23 @@
+        SUBROUTINE HAMILTONIAN(N,LAM,H,HARMONIC_ARRAY, 
+     $       MORSE_ARRAY,DIAG_ARR_HARMONIC,DIAG_ARR_MORSE,
+     $       OFF_DIAGONAL_ARR)
+
+            IMPLICIT NONE 
+            INTEGER N,I 
+            DOUBLE PRECISION HARMONIC_ARRAY(N+2),MORSE_ARRAY(N+2)
+            DOUBLE PRECISION DIAG_ARR_HARMONIC(N),DIAG_ARR_MORSE(N)
+            DOUBLE PRECISION OFF_DIAGONAL_ARR(N-1)
+            DOUBLE PRECISION LAM,H,C 
+
+            C = 1D0/(LAM**2 * H**2)
+
+        DO I=1,N
+            DIAG_ARR_HARMONIC(I) = 2D0*C + HARMONIC_ARRAY(I+1)
+            DIAG_ARR_MORSE(I) = 2D0*C + MORSE_ARRAY(I+1)
+        ENDDO
+        DO I=1,N-1
+            OFF_DIAGONAL_ARR(I) = -C
+        ENDDO
+
+            RETURN 
+            END 
