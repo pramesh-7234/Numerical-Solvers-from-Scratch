@@ -1,0 +1,8 @@
+rmin = -2.0
+rmax = 10.0
+lam = 10.0
+num_states = 6
+bis_tol = 1e-13
+inviter_tol = 1e-11
+N = (100, 200, 400, 800, 1600, 3200)
+compiler_flags = -g -Wall -fcheck=all
