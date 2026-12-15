@@ -1,0 +1,118 @@
+Experimental validation: six J=0 vibrational states per molecule
+Grid sizes: (1600, 3200) dimensionless box: (-1.5, 3.0)
+Bisection tolerance: 1e-13 Inverse iteration tolerance: 1e-11
+Inputs: measured D0 and spectroscopic omega_e; De inferred from Morse ZPE.
+Not a fully independent test: spectroscopic omega_e may incorporate some of the reference transitions.
+Adjacent spacings are derived from the same reference terms, not additional independent measurements.
+No rotational line positions, intensities or experimental wavefunctions are predicted or compared.
+Reference term uncertainties not uniformly available; no statistical significance is claimed.
+
+Sources:
+NIST isotopic masses: https://physics.nist.gov/cgi-bin/Compositions/stand_alone.pl
+NIST Huber-Herzberg compilation, H(35Cl) X ground state: https://webbook.nist.gov/cgi/cbook.cgi?ID=C7647010&Mask=1000
+Martin and Hepburn, J. Chem. Phys. 109, 8139 (1998), D0=35748.2 +/- 0.8 cm^-1: https://pubs.aip.org/aip/jcp/article-abstract/109/19/8139/475863/Determination-of-bond-dissociation-energies-by
+Rank, Eastman, Rao and Wiggins, JOSA 52, 1-7 (1962), Table II, observed v0: https://doi.org/10.1364/JOSA.52.000001
+NIST Huber-Herzberg compilation, 12C16O X ground state: https://webbook.nist.gov/cgi/cbook.cgi?ID=C630080&Mask=1000
+Phys. Rev. A 108, 042802 (2023), D0=89602.80 +/- 0.10 cm^-1: https://doi.org/10.1103/PhysRevA.108.042802
+Long et al., MethodsX 7, 101127 (2020), Table 2 experimental column, citing Coxon and Hajigeorgiou, Can. J. Phys. 70, 40-54 (1992): https://doi.org/10.1016/j.mex.2020.101127
+
+==============================================================================
+HCl (1H-35Cl)
+Observed band origins, Rank et al., Table II; relative to v=0.
+omega_e_cm: 2990.9463
+D0_cm: 35748.2
+D0_unc_cm: 0.8
+re_A: 1.274552
+mu_u: 0.9795925394
+mu_kg: 1.626651683e-27
+De_cm: 37228.65488
+De_J: 7.395270725e-19
+force_constant_N_m: 516.3128583
+a_inv_A: 1.868376663
+lam: 24.89423155
+morse_omega_exe_cm: 60.07307945
+morse_ZPE_cm: 1480.45488
+Running N=1600, lambda=24.8942316
+harmonic: maximum residual=9.1811e-12, maximum inverse iterations=3
+morse: maximum residual=9.9710e-12, maximum inverse iterations=3
+Running N=3200, lambda=24.8942316
+harmonic: maximum residual=8.2682e-12, maximum inverse iterations=3
+morse: maximum residual=2.3015e-13, maximum inverse iterations=3
+Numerical zero point (H/M) = 1495.468552 / 1480.450404 cm^-1 (above potential minimum).
+Morse numerical D0 = 35748.204476 cm^-1 (calibration check, not independent validation).
+
+Ground-state transitions (fundamental and overtones)
+     Band     Experiment       Harmonic          Morse      H err %      M err %
+0->1          2885.9775      2990.9279      2870.7838      3.63656      0.52647
+0->2          5667.9841      5981.8374      5621.4083      5.53730      0.82174
+0->3          8346.7820      8972.7285      8251.8767      7.49926      1.13703
+0->4         10922.8100     11963.6013     10762.1920      9.52860      1.47048
+0->5         13396.1900     14954.4556     13152.3570     11.63216      1.82017
+Harmonic MAE: 728.761422 cm^-1; RMSE: 895.853297 cm^-1; max |error|: 1558.265588 cm^-1
+Morse MAE: 112.225166 cm^-1; RMSE: 139.039455 cm^-1; max |error|: 243.833019 cm^-1
+Maximum absolute finite-difference transition error (H/M): 0.275912 / 0.182136 cm^-1
+Maximum coarse-to-fine transition change (H/M): 0.827103 / 0.545998 cm^-1
+
+Adjacent-level spacings (derived)
+     Band     Experiment       Harmonic          Morse      H err %      M err %
+0->1          2885.9775      2990.9279      2870.7838      3.63656      0.52647
+1->2          2782.0066      2990.9095      2750.6245      7.50907      1.12804
+2->3          2678.7979      2990.8911      2630.4684     11.65050      1.80415
+3->4          2576.0280      2990.8727      2510.3153     16.10405      2.55093
+4->5          2473.3800      2990.8543      2390.1650     20.92175      3.36443
+Harmonic MAE: 311.653118 cm^-1; RMSE: 344.073544 cm^-1; max |error|: 517.474329 cm^-1
+Morse MAE: 48.766604 cm^-1; RMSE: 54.395447 cm^-1; max |error|: 83.215035 cm^-1
+Maximum absolute finite-difference transition error (H/M): 0.0919711 / 0.0505406 cm^-1
+Maximum coarse-to-fine transition change (H/M): 0.275709 / 0.151514 cm^-1
+
+==============================================================================
+CO (12C-16O)
+Experimental term values, Long et al., Table 2 (ref. 16); ground term subtracted for comparison.
+omega_e_cm: 2169.81358
+D0_cm: 89602.8
+D0_unc_cm: 0.1
+re_A: 1.128323
+mu_u: 6.856208638
+mu_kg: 1.138500231e-26
+De_cm: 90684.46196
+De_J: 1.801397738e-18
+force_constant_N_m: 1901.862483
+a_inv_A: 2.297575288
+lam: 83.58733008
+morse_omega_exe_cm: 12.97932102
+morse_ZPE_cm: 1081.66196
+Running N=1600, lambda=83.5873301
+harmonic: maximum residual=4.1863e-14, maximum inverse iterations=3
+morse: maximum residual=4.0223e-14, maximum inverse iterations=3
+Running N=3200, lambda=83.5873301
+harmonic: maximum residual=3.9520e-14, maximum inverse iterations=3
+morse: maximum residual=3.3203e-13, maximum inverse iterations=3
+Numerical zero point (H/M) = 1084.895589 / 1081.650848 cm^-1 (above potential minimum).
+CO literature ground term = 1081.701000 cm^-1 (spectroscopically inferred; descriptive only).
+Morse numerical D0 = 89602.811112 cm^-1 (calibration check, not independent validation).
+
+Ground-state transitions (fundamental and overtones)
+     Band     Experiment       Harmonic          Morse      H err %      M err %
+0->1          2143.3410      2169.7688      2143.8116      1.23302      0.02196
+0->2          4260.1320      4339.4927      4261.6238      1.86287      0.03502
+0->3          6350.5090      6509.1719      6353.4390      2.49843      0.04614
+0->4          8414.5400      8678.8062      8419.2599      3.14059      0.05609
+0->5         10452.2930     10848.3958     10459.0888      3.78963      0.06502
+Harmonic MAE: 184.964090 cm^-1; RMSE: 227.554186 cm^-1; max |error|: 396.102786 cm^-1
+Morse MAE: 3.281624 cm^-1; RMSE: 3.987280 cm^-1; max |error|: 6.795799 cm^-1
+Maximum absolute finite-difference transition error (H/M): 0.672114 / 0.599471 cm^-1
+Maximum coarse-to-fine transition change (H/M): 2.01514 / 1.79736 cm^-1
+
+Adjacent-level spacings (derived)
+     Band     Experiment       Harmonic          Morse      H err %      M err %
+0->1          2143.3410      2169.7688      2143.8116      1.23302      0.02196
+1->2          2116.7910      2169.7240      2117.8121      2.50062      0.04824
+2->3          2090.3770      2169.6792      2091.8152      3.79368      0.06880
+3->4          2064.0310      2169.6343      2065.8208      5.11636      0.08672
+4->5          2037.7530      2169.5895      2039.8289      6.46970      0.10187
+Harmonic MAE: 79.220557 cm^-1; RMSE: 87.546671 cm^-1; max |error|: 131.836537 cm^-1
+Morse MAE: 1.359160 cm^-1; RMSE: 1.472807 cm^-1; max |error|: 2.075929 cm^-1
+Maximum absolute finite-difference transition error (H/M): 0.224043 / 0.19144 cm^-1
+Maximum coarse-to-fine transition change (H/M): 0.671779 / 0.574038 cm^-1
+
+Completed. All raw solver files and comparison tables preserved in /home/pramesh/Desktop/qm_proj/error_analysis/experimental_validation/run_20261214_194911_329956
