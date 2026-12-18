@@ -357,6 +357,7 @@ The following books were particularly helpful during the
 development of this project:
 
 - *Numerical Linear Algebra* — Lloyd N. Trefethen and David Bau III.
+- *Linear Algebra* - Friedberg, Insel and Spence
 - *Numerical Recipes: The Art of Scientific Computing* —
   William H. Press et al.
 - *Practical Quantum Mechanics* — Siegfried Flügge.
